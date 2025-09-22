@@ -1,0 +1,167 @@
+
+body{
+    background-color: rgba(253, 155, 102, 0.9)
+}
+
+#image{
+    width:100%;
+    height: 600px;
+    position: relative;
+    display: inline-block;
+
+}
+
+#topic {
+    position: absolute;
+    top:35%;
+    left: 50%;
+    color: rgb(71, 81, 89);
+
+}
+
+#div2{
+    background:linear-gradient(rgba(173,216,230,0.9),rgba(253,146,87,0.85));
+    width:100%;
+    height: 370px;
+}
+
+#text1{
+    text-align:left;
+    width: 40%;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    padding-left: 40px;
+}
+
+#double{
+    font-size: 30px;
+}
+
+#Veiw_worlout_plan{
+    background-color:rgb(182, 95, 61);
+    background-image: url("../images/blog10.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#workout_plan_form{
+    background-image: url("../images/bg2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.menwomen{
+    background-color: rgba(224, 232, 235, 0.8);
+    border: 0px;
+    padding: 20px;
+    margin: 20px;
+    font-size: 23px;
+    border-radius: 15px;
+}
+
+#workout_plan_form_fieldset{
+    background-color: rgba(249, 222, 181,0.9);
+    width:700px;
+    margin: auto;
+    box-shadow: 1px 1px 1px 1px;
+    border-color: rgb(249, 222, 181);
+    border:5px;
+}
+
+#inputText{
+    width: 250px;
+    height: 30px;
+    border-radius: 5px;
+    border-color: rgb(206, 74, 30);
+}
+
+#inputOther{
+    border-color: rgb(206, 74, 30);
+}
+
+#formRight{
+    float:right;
+    width: 50%;
+}
+
+#formLeft{
+    float: left;
+    width: 50%;
+}
+
+#bs{
+    width: 300px;
+    height: 45px;
+    font-weight: bold;
+    background-color: rgb(17, 112, 31);
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+#bs:hover{
+    background-color: rgba(17, 112, 31,0.6);
+}
+
+#purposeLeft{
+    
+    width:50%;
+    float: left;
+}
+
+#Veiw_worlout_plan{
+    display: none;
+}
+
+#workout_plan_form{
+    display: none;
+}
+
+.btn{
+    width:500px;
+    height: 50px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    border: none;
+    background-color: rgb(143, 100, 84);;
+    color: bisque;
+    margin-left: 36%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    cursor: pointer;
+
+}  
+
+.btn:hover{
+    color: rgb(79, 57, 49); 
+    background-color:bisque; 
+    box-shadow: 2px 2px rgb(143, 100, 84); ;
+}
+
+.imageList{
+    float:left;  
+}
+
+.samplePlan{
+    width: 250px;   /*not working*/
+    height: 400px;
+    
+}
+
+#purposeRight{
+    
+    width:50%;
+    float: right;
+}
+
+.purpose{
+    background-color: rgba(210, 179, 162, 0.7);
+    width:100%;
+    height:250px;
+}
+

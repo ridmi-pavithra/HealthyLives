@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs</title>
+
+    <link rel="icon" type="image/x-icon" href="../images/logo2.png">
+
+    <script src="../js/FAQsJS.js">
+
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    
+    
+    <!--Link Style Sheet-->
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/FAQs.css">
+    
+
+</head>
+<body>
+    <!--Header starts here-->
+    <header>
+
+        <img id="logo" src="../images/logo.png" width="100px" height="100px">
+
+        <nav class="navbar">
+            
+            <ul class="tabs">
+
+                <li class="mlist"><a href="../index.php"> Home </a></li>
+                <li class="mlist"><a href="about.html"> About us </a></li>
+                <li class="mlist">
+
+                    <a href="#"> Services </a>
+
+                    <div class="drop-down">
+                        <ul>
+                            <li><a href="appointment.html"> Book Appointments </a></li>
+                            <li><a href="../php/telemedicine.php"> Telemedicine </a></li>
+                            <li><a href="../php/packages.php">Health Checkup Packages</a></li>
+                            <li><a href="bmi.html">BMI Calculator</a></li>
+                            <li><a href="diet.html">Diet Plan</a></li>
+                            <li><a href="../php/workout.php">Workout Plan</a></li>
+                            <li><a href="../php/payment.php">Make Payments Online</a></li>
+                        </ul>
+                    </div>
+
+                </li>
+                <li class="mlist">
+
+                    <a href="#">Resources</a>
+
+                    <div class="drop-down">
+                        <ul>
+                            <li><a href="blog.html">Health Blog</a></li>
+                            <li><a href="health conditions.html">Health Conditions Guide</a></li>
+                        </ul>
+                    </div>
+
+                </li>
+                <li class="mlist">
+
+                    <a href="#">Support</a>
+
+                    <div class="drop-down">
+                        <ul>
+                            <li><a href="../php/donation.php">Donations</a></li>
+                            <li><a href="../php/feedback.php">Feedback</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="mlist-login"><a href="../php/login.php"><button class="button" id="login-button">Login</button></a></li>
+                <li class="mlist" id="mlist-profile"><a href="../php/profile.php"><img src="../images/profile.png" class="profile-icon" title="Go to profile"></a></li>
+
+            </ul> 
+
+        </nav>
+
+    </header>
+    <!--Header ends here-->
+    
+    
+<div class="faqContent">
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+    <h1 id="FAQsTop">Do You Have Questions?</h1>
+        
+        <fieldset id="fieldsetFAQs">
+    <h2 style="text-align: center;">Frequently Asked Questions</h2>
+     <h3>Popular Topics</h3>
+     <hr />
+
+     <!--Button List -->
+     <fieldset id="btnListFieldset">
+         <div id="btnList">
+             <button type="button" onclick="Topics('payments')" class="btn"><img class="BtnImg" src="../images/payment.jpeg"><br />Payments</button>
+             <button type="button" onclick="Topics('availability')" class="btn"><img class="BtnImg" src="../images/DoctorAvailability.png""><br />Availability</button>
+             <button type="button" onclick="Topics('security')" class="btn"><img class="BtnImg" src="../images/security.png"><br />Security</button>
+             <button type="button" onclick="Topics('appointment')" class="btn"><img class="BtnImg" src="../images/Appointment.jpg"><br />Appointment</button>
+         </div>
+     </fieldset>
+     <hr />
+     <h4 id="topic">Payments</h4>
+    
+     <!--Question List-->
+     <fieldset id="Qstn">
+         <div class="question" id="Q1" onclick="ShowAns('A1')">What happens if I overpay for my appointment?</div>
+         <div class="answer" id="A1">If you accidentally overpay for your appointment, the excess amount will be credited to your account for future use or refunded to you upon request. Please contact our billing department for assistance in resolving any overpayment issues.</div>
+     </fieldset>
+ 
+     <fieldset id="Qstn">
+         <div class="question" id="Q2" onclick="ShowAns('A2')">How do I dispute a billing error or incorrect charge on my account?</div>
+         <div class="answer" id="A2">If you believe there is a billing error or incorrect charge on your account, please contact our billing department immediately. We will investigate the issue and work to resolve any discrepancies as quickly as possible.</div>
+     </fieldset>
+ 
+     <fieldset id="Qstn">
+         <div class="question" id="Q3" onclick="ShowAns('A3')">Is there an option for cash payments?</div>
+         <div class="answer" id="A3">No, we currently do not accept cash payments through our website system. We offer various online payment methods, including credit/debit cards and other electronic payment options, to make the payment process convenient and secure for our users. </div>
+     </fieldset>
+ 
+ 
+     <fieldset id="Qstn">
+         <div class="question" id="Q4" onclick="ShowAns('A4')">Can I pay for my appointment using multiple payment methods?</div>
+         <div class="answer" id="A4">Yes, we allow split payments using multiple payment methods. Please inform our staff of your preferred payment arrangement when checking in for your appointment.</div>
+     </fieldset>
+ 
+     <fieldset id="Qstn">
+         <div class="question" id="Q5" onclick="ShowAns('A5')">Is my payment information stored on your website?</div>
+         <div class="answer" id="A5">We do not store your payment information on our website. All payment transactions are processed securely through our payment gateway partners.</div>
+     </fieldset>
+     <!--End of the Question List-->
+    
+ </fieldset>
+    <br>
+    <p id="endOfFAQsPage">Still have questions? Reach out to our support team <a href="../index.php#contact-us">Here</a></p>
+    <br>
+</div>
+
+    <!--Footer starts here-->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-obj" id="footer-overview">
+                <img src="../images/logo-white.jpeg" alt="logo" id="footer-logo">
+                <h4>Empowering Wellness, Enriching Lives.</h4>
+ 
+                <ul id="follow-icons">
+                 <li><a href="https://www.facebook.com/healthylives.lk/"><img src="../images/facebook.png"></a></li>
+                 <li><a href="https://www.instagram.com/healthylives.lk/"><img src="../images/instagram.png"></a></li>
+                 <li><a href="https://twitter.com/healthyliveslk"><img src="../images/twitter.png"></a></li>
+                </ul>
+ 
+            </div>
+ 
+            <div class="vertical-line"></div>
+ 
+            <div class="footer-obj" id="footer-links1">
+             <h3>Quick Links</h3>
+             <ul>
+                <li><a href="../index.php">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="../index.php#contact-us">Contact Us</a></li>
+                <li><a href="../index.php#services-section">Services</a></li>
+                <li><a href="../php/feedback.php">Feedback</a></li>
+                <li><a href="../php/donation.php">Donations</a></li>
+             </ul>
+            </div>
+ 
+            <div class="footer-obj" id="footer-link2">
+             <ul>
+                <li><a href="blog.html">Health Blog</a></li>
+                <li><a href="FAQs.html">FAQs</a></li>
+                <li><a href="terms.html">Terms & Conditions</a></li>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+             </ul>
+            </div>
+ 
+            <div class="vertical-line"></div>
+ 
+            <div class="footer-obj" id="footer-news">
+             <h3>Subscribe to our wellness newsletter</h3>
+             <p>Stay informed and inspired! Subscribe to our newsletter<br>for the latest updates, health tips, and exclusive offers<br>delivered straight to your inbox.</p><br>
+             <input type="email" name="newsLetter" id="newsLetter" placeholder="Email address">
+             <button value="Subscribe" id="newsletter-btn">Subscribe</button>
+             </div> 
+ 
+         </div>
+         
+         <br><br><br><br><br><br><br>
+
+         <p id="copyright">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Copyright &copy; 2024 Healthy Lives (24_Y1_S1_MTR-10)</p>
+
+    </footer>
+    <!--Footer ends here-->
+
+</body>
+
+</html>

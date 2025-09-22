@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Appointment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    
+  <link rel="stylesheet" href="../styles/appointment.css">
+  <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+  <!--Header starts here-->
+  <header>
+
+    <img id="logo" src="../images/logo.png" width="100px" height="100px">
+
+    <nav class="navbar">
+        
+        <ul class="tabs">
+
+          <li class="mlist"><a href="../index.php"> Home </a></li>
+          <li class="mlist"><a href="about.html"> About us </a></li>
+        <li class="mlist">
+
+                <a href="#"> Services </a>
+
+                <div class="drop-down">
+                    <ul>
+                      <li><a href="appointment.html"> Book Appointments </a></li>
+                      <li><a href="../php/telemedicine.php"> Telemedicine </a></li>
+                      <li><a href="../php/packages.php">Health Checkup Packages</a></li>
+                      <li><a href="bmi.html">BMI Calculator</a></li>
+                      <li><a href="diet.html">Diet Plan</a></li>
+                      <li><a href="../php/workout.php">Workout Plan</a></li>
+                      <li><a href="../php/payment.php">Make Payments Online</a></li>
+              </ul>
+                </div>
+
+            </li>
+            <li class="mlist">
+
+                <a href="#">Resources</a>
+
+                <div class="drop-down">
+                    <ul>
+                        <li><a href="blog.html">Health Blog</a></li>
+                        <li><a href="health conditions.html">Health Conditions Guide</a></li>
+                    </ul>
+                </div>
+
+            </li>
+            <li class="mlist">
+
+                <a href="#">Support</a>
+
+                <div class="drop-down">
+                    <ul>
+                      <li><a href="../php/donation.php">Donations</a></li>
+                      <li><a href="../php/feedback.php">Feedback</a></li>
+              </ul>
+                </div>
+            </li>
+            <li class="mlist-login"><a href="../php/login.php"><button class="button" id="login-button">Login</button></a></li>
+            <li class="mlist" id="mlist-profile"><a href="../php/profile.php"><img src="../images/profile.png" class="profile-icon" title="Go to profile"></a></li>
+
+        </ul> 
+
+    </nav>
+
+</header>
+<!--Header ends here-->
+<br><br><br><br><br>
+  <div class="container">
+    <div class="card">
+      <h2>Doctor Appointment</h2>
+      <form action="../php/appointment-form.php" method="POST">
+        <div class="form-group">
+          <label for="doctor-name">Doctor Name:</label>
+          <select id="doctor-name" name="doctor-name">
+            <option value="Select Your Doctor">Select Your Doctor</option>
+            <option value="G.S.Sahabandu">G.S.Sahabandu</option>
+            <option value="Surani Ranasooriya">Surani Ranasooriya</option>
+            <option value="Gotabaya Jayasinghe">Gotabaya Jayasinghe</option>
+            <option value="Manilka Sumanathilaka">Manilka Sumanathilaka</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="specialization">Specialization:</label>
+          <select id="Specialization" name="Specialization">
+            <option value="Select Specialization">Select Specialization</option>
+            <option value="Endocrinolodist">Endocrinolodist</option>
+            <option value="Cardiologist">Cardiologist</option>
+            <option value="Ayurvedic Surgeon">Ayurvedic Surgeon</option>
+            <option value="Canser Surgeon">Canser Surgeon</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="Hospital">Hospital:</label>
+          <select id="Hospital" name="Hospital">
+            <option value="Select the Hospital">Select the Hospital</option>
+            <option value="Lankka Hospital, COlombo">Lankka Hospital, COlombo</option>
+            <option value="Asiri Hospital">Asiri Hospital</option>
+            <option value="Duradans Hospital,colombo 05">Duradans Hospital,colombo 05</option>
+            <option value="NainWells Hospital">NainWells Hospital</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="date">Date:</label>
+          <input type="date" id="date" name="date">
+       </div>
+       <!-- <button type="submit">Submit</button>-->
+      <a href="../php/appointment-form.php"><button class="button" id="Submit">Submit</button></a>
+    </form>
+    </div>
+    <br>
+    
+    <!-- Doctor view -->
+    <table class="custom-table">
+      <tr>
+          <td>
+            <div class="card doctor-card">
+              <img src="../images/bg11.jpeg" alt="Doctor Image">
+              <h5>Male</h5>
+              <h3>Gotabaya Jayasinghe </h3>
+              <h4>Cardiologist </h4>
+            </div>
+
+        </td>
+          <td >
+            <div class="card doctor-card">
+              <img src="../images/bg11.jpeg" alt="Doctor Image">
+              <h5>Male</h5>
+              <h3>Manilka Sumanathilaka </h3>
+              <h4> Endocrinolodist</h4>
+            </div>
+            <td>
+              <div class="card doctor-card">
+                <img src="../images/bg11.jpeg" alt="Doctor Image">
+                <h5>Male</h5>
+                <h3>G.S.Sahabandu </h3>
+                <h4>Ayurvedic Surgeon </h4>
+              </div>
+  
+          </td>
+            <td >
+              <div class="card doctor-card">
+                <img src="../images/bg11.jpeg" alt="Doctor Image">
+                <h5>Female</h5>
+                <h3>Surani Ranasooriya </h3>
+                <h4>Canser Surgeon </h4>
+              </div>
+          </td>
+         
+      </tr>   
+  </table>
+  </div>
+  </div>
+  <br><br><br><br>
+  <!--Footer starts here-->
+  <footer>
+    <div class="footer-container">
+       <div class="footer-obj" id="footer-overview">
+           <img src="../images/logo-white.jpeg" alt="logo" id="footer-logo">
+           <h4>Empowering Wellness, Enriching Lives.</h4>
+
+           <ul id="follow-icons">
+            <li><a href="https://www.facebook.com/healthylives.lk/"><img src="../images/facebook.png"></a></li>
+            <li><a href="https://www.instagram.com/healthylives.lk/"><img src="../images/instagram.png"></a></li>
+            <li><a href="https://twitter.com/healthyliveslk"><img src="../images/twitter.png"></a></li>
+           </ul>
+
+       </div>
+
+       <div class="vertical-line"></div>
+
+       <div class="footer-obj" id="footer-links1">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="../index.php">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="../index.php#contact-us">Contact Us</a></li>
+          <li><a href="../index.php#services-section">Services</a></li>
+          <li><a href="../php/feedback.php">Feedback</a></li>
+          <li><a href="../php/donation.php">Donations</a></li>
+        </ul>
+       </div>
+
+       <div class="footer-obj" id="footer-link2">
+        <ul>
+          <li><a href="blog.html">Health Blog</a></li>
+          <li><a href="FAQs.html">FAQs</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+        </ul>
+       </div>
+
+       <div class="vertical-line"></div>
+
+       <div class="footer-obj" id="footer-news">
+        <h3>Subscribe to our wellness newsletter</h3>
+        <p>Stay informed and inspired! Subscribe to our newsletter<br>for the latest updates, health tips, and exclusive offers<br>delivered straight to your inbox.</p><br>
+        <input type="email" name="newsLetter" id="newsLetter" placeholder="Email address">
+        <button value="Subscribe" id="newsletter-btn">Subscribe</button>
+        </div> 
+
+    </div>
+    
+    <br><br><br><br><br><br><br>
+    <p id="copyright">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Copyright &copy; 2024 Healthy Lives (24_Y1_S1_MTR-10)</p>
+    
+</footer>
+<!--Footer ends here-->
+
+</body>
+</html>

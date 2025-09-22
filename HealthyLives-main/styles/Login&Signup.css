@@ -1,0 +1,72 @@
+body{
+    background-color: lightcyan;
+    background-size: cover;
+
+}
+
+.textQ {
+    color: rgb(48, 101, 101);
+    font-size: 14px;
+}
+
+/*----Text Boxes----*/
+.txt {
+    width:300px;
+    height:40px;
+    border: 1px solid #f7f4f4;
+    border-radius: 25px;
+    padding: 5px;
+    color: grey;
+
+}
+/*----Create account button and login button----*/
+#submit {
+    width: 300px;
+    height: 40px;
+    border: 1px solid #000;
+    padding: 10px;
+    background-color: rgb(24, 24, 80);
+    color: aliceblue;
+}
+
+/*----Fieldset of Singin and login form----*/
+.fieldset1 {
+    width: 300px;
+    height: 520px;
+    border: 5px solid rgba(255,255,255,0.75);
+    border-radius:5px;
+    padding: 20px;
+    margin: auto;
+    align-content: center;
+    background-color: rgba(255,255,255,0.65)
+}
+
+#condition {
+    font-size:10px;
+    text-align:center
+}
+
+.loginOrsignup {
+    text-align:center;
+}
+
+#inputDiv {
+    text-align:center;
+}
+
+#PWmatch {
+    color:red;
+}
+
+.content{
+    background-image: url("../images/loginSignupBg1.jpg");
+    background-size: cover;
+    background-position: center; /* Center the background image */
+    background-repeat: no-repeat;
+    background-color: rgb(65, 196, 196);
+    
+}
+
+#RememberAndForgot {
+    font-size: 13px;
+}

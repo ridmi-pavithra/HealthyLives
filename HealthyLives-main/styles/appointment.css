@@ -1,0 +1,94 @@
+.card {
+  background-color: #3498db;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center; 
+}
+
+.form-group {
+  margin-bottom: 10px;
+  display: inline-block; 
+  margin-right: 10px; 
+}
+
+label {
+  margin-bottom: 5px;
+  display: block;
+}
+
+input[type="text"],
+input[type="date"],
+select {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  box-sizing: border-box;
+  width: 200px; /* Set a fixed width for inputs and selects */
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #2980b9;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  width: auto; /* Allow button to adjust width based on content */
+}
+
+
+.doctor-card {
+  margin-top: 20px;
+  width: 250px;
+  height: 320px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.doctor-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.doctor-card h2,
+.doctor-card h3 {
+  margin: 0;
+}
+
+.doctor-card button {
+  padding: 10px 20px;
+  background-color: #2980b9;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+}
+
+.doctor-card button:hover {
+  background-color: #2471a3;
+}
+
+.custom-table {
+  border-collapse: collapse;
+  width: 70%;
+  margin-left: 40px;
+}
+
+.custom-table td, .custom-table th {
+  padding:30px 30px;
+  
+  text-align: left;
+}
+
+/* Some CSS elements from https://www.w3schools.com/css/default.asp */

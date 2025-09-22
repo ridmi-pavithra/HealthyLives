@@ -1,0 +1,96 @@
+@charset "utf-8";
+
+body{
+    background-color: lightcyan;
+    background-size: cover;
+}
+
+#FAQsTop{
+    text-align:center;
+    font-weight:bold;
+    color:white;
+}
+
+#btnList {
+    list-style-type: none;
+}
+
+#btnListFieldset{
+    padding-left:150px;
+    background-color: rgba(242, 245, 246, 0.75);
+    border:2px solid whitesmoke;
+    border-radius:30px;
+}
+
+.btn {
+    width: 100px;
+    height: 100px;
+    margin: 5px 10px 10px 10px;
+    border-radius: 15px;
+    padding-top: 30px;
+    float: left;
+}
+
+.btn:hover {
+    width: 100px;
+    height: 100px;
+    box-shadow:#217f8a 5px 5px;
+    font-weight:bold;
+    text-shadow:1px #217f8a;
+}
+
+
+#Qstn{
+    margin-bottom:10px;
+    margin-top:10px;
+    border:2px solid whitesmoke;
+}
+
+.question {
+    cursor: pointer;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.answer {
+    display: none;
+    margin-bottom: 20px;
+}
+
+
+
+#fieldsetFAQs {
+    width:800px;
+    height:650px;
+    overflow:scroll;
+    overflow-x:auto;
+    margin:auto;
+    background-color: rgba(255,255,255,0.65);
+    border: 0px solid; 
+    border-radius: 25px;
+}
+
+.faqContent {
+    background-image: url("../images/FAQsbg4.jpg");
+    background-color: lightcyan;
+    background-size: cover;
+    background-position: center; 
+    background-repeat: no-repeat;
+
+}
+
+.BtnImg{
+    height:30px;
+    width:30px;
+    
+}
+
+#endOfFAQsPage{
+    text-align:center;
+    color:white;
+
+}
+
+
+
+

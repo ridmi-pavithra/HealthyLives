@@ -1,0 +1,405 @@
+@charset "utf8";
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {box-sizing: border-box}
+.mySlides {display: none}
+
+body {
+    font-family: Roboto;
+    margin: 0;
+    padding: 0;
+    background-image : url("../images/feedbackbackground.jpg");
+}
+
+/* Header styling starts here */
+header {
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 5px 5px;
+    background-color: #35bbca;
+    display: flex;
+    justify-content:space-between;
+    align-items:baseline;
+    z-index: 99;
+    box-shadow:0 0 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+#logo {
+    width: 250px;
+    height: 90px;
+    float: left;
+}
+
+.navbar {
+    margin: 0;
+    padding: 0;
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+li a {
+    padding: 15px 20px;
+    text-decoration: none;
+    transition: font-weight 0.5s ease; 
+    color: white;
+    font-size: 16px;
+}
+
+li.mlist a:hover {
+    font-weight: bold;
+    background-color: #217f8a;
+}
+
+.mlist{
+    float:left;
+    position:relative;
+}
+
+div ul li:hover {
+    background-color: #217f8a;
+}
+
+div ul li {
+    margin: 0;
+    padding:15px 25px;
+    border:2px solid whitesmoke;
+}
+
+/* Drop down menu styling */
+.drop-down {
+    display: none; /* Hidden by default */
+    position: absolute;
+    top: calc(100% + 15px);
+    left: 0;
+    background-color: #35bbca;
+    z-index:auto;
+    width:330px;
+}
+
+#sub-heading {
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 15px 25px;
+}
+
+.mlist:hover .drop-down {
+    display:block; /* Display dropdown on hover */
+}
+
+/* Login button styling */
+.mlist-login{
+    float:left;
+    position:relative;
+}
+
+.button {
+    position:relative;
+    top: -8px;
+    font-size: 16px;
+    color: #fff;
+    background: transparent;
+    width: 150px;
+    height: 40px;
+    border: 2px solid #fff;
+    border-radius: 6px;
+}
+
+#login-button:hover {
+    font-weight: bold;
+    background: #fff;
+    color: #217f8a;
+}
+
+.profile-icon {
+    position:relative;
+    top: -8px;
+    margin-left: 10px;
+    float: left;
+    width: 40px;
+}
+
+li#mlist-profile a:hover {
+    background-color: transparent; 
+}
+
+//* Feedback body styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #061533;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: rgb(85, 9, 49);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+textarea {
+    height: 100px;
+}
+
+input[type="submit"],
+button.submit-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #17a14c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover,
+button.submit-button:hover {
+    background-color: #116817;
+}
+
+/* Styling for rating stars */
+.rating {
+    display: flex;
+}
+
+.rating input[type="radio"] {
+    display: none;
+}
+
+.rating label {
+    font-size: 2rem;
+    color: #ccc;
+    cursor: pointer;
+}
+
+.rating label:hover,
+.rating label:hover ~ label,
+.rating input[type="radio"]:checked ~ label {
+    color: #13042d;
+}
+/* Footer Styles */
+footer {
+    text-align: center;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+}
+
+/* Media Query for Responsive Adjustments */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+    .navbar ul {
+        flex-direction: column;
+    }
+    .navbar li {
+        width: 100%;
+        text-align: center;
+    }
+}
+/* Footer Styling starts here*/
+
+footer {
+    position: relative;
+    height: 60px;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    clear: both;
+}
+
+footer {
+    width: 100%;
+    height: 577px;
+    background-image:url('../images/footer.jpeg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 20px;
+}
+
+#footer-logo {
+    height: 50px;
+    width: 150px;
+}
+
+#follow-icons {
+    display: flex;
+}
+
+#follow-icons img{
+    width: 30px;
+}
+
+#follow-icons li {
+    margin-right: 30px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: center; /* Center the boxes horizontally within the row */
+    margin-bottom: 30px;
+}
+
+.footer-obj {
+    margin: 30px;
+    padding: 10px;
+}
+
+.footer-obj ul li a {
+    color: white;
+}
+
+#footer-link2 {
+    margin-top: 105px;
+}
+
+#newsLetter {
+    height: 40px;
+    width: 250px;
+    border-radius: 6px;
+    padding: 0 10px;
+}
+
+#newsletter-btn {
+    color: white;
+    background-color: #013042;
+    height: 40px;
+    width: 150px;
+    border: 2px solid white;
+    border-radius: 6px;
+}
+
+#newsletter-btn:hover {
+    background-color: #fff;
+    color: #013042;
+    border: 2px solid #013042;
+}
+
+.vertical-line {
+    border-left: 2px solid white; 
+    height: 280px; 
+}
+
+#copyright {
+    text-align: left;
+    font-size: smaller;
+}
+
+/* Responsive styling using media queries */
+@media screen and (max-width: 1014px) {
+
+    #logo {
+        width: 120px;
+        height: 50px;
+    }
+
+    header {
+        padding: 10px 20px;
+    }
+
+    nav {
+        display:none;
+    }
+
+    .slideshow-container {
+        top: 60px;
+        height: 300px;
+        position: relative;
+        margin: auto;
+    }
+
+    .welcome-message {
+        font-size: 30px;
+        height:345px;
+        padding: 50px;
+    }
+
+    #video {
+
+        padding: 0px;
+        position: static;
+        height: 250px;
+    }
+
+    #video-container {
+        display: block;
+        margin: auto;
+    }
+
+    #summary {
+        display: none;
+    }
+
+    .home-headings h1 {
+        font-size: 200%;
+        font-weight:700;
+    }
+
+    .services h3 {
+        font-size: 0.9em;
+    }
+
+    .services p {
+        font-size: 0.75em;
+    }
+
+    footer {
+        font-size: 0.75em;;
+    }
+
+    #footer-link2 {
+        margin-top: 65px;
+    }
+
+    #newsLetter {
+        width: 150px;
+        border-radius: 6px;
+    }
+
+    #newsletter-btn {
+        width: 80px;
+    }
+
+    .footer-obj {
+        margin: 0px;
+    }
+}
